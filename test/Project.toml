@@ -5,3 +5,4 @@ UnitfulAstro = "6112ee07-acf9-5e0f-b108-d242c714bf9f"
 
 [compat]
 Test = "< 0.0.1, 1"
+Unitful = "1.30.0"
